@@ -1,0 +1,6 @@
+{
+  "name": "ITC Guard",
+  "description": "Advisory Indian GST invoice extraction workbench for Invoice Management System (IMS) review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
