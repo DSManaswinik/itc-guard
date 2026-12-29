@@ -9,7 +9,7 @@ A genuine GST invoice can still be ineligible for Input Tax Credit (ITC). ITC Gu
 
 Built for the Gemini 4 Sprints, Hyderabad Edition.
 
-![Architecture](docs/architecture.png)
+![Architecture](architecture.png)
 
 ## How it works
 
