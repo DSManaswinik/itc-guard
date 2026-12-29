@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Deep navy + off-white base palette */
+  --color-canvas: #F6F7F9;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFF2F6;
+  --color-ink: #0F213A;
+  --color-ink-secondary: #3E4C5E;
+  --color-ink-muted: #64748B;
+  --color-line: #E2E6EC;
+  --color-line-strong: #CBD3DE;
+  --color-accent: #0F213A;
+  --color-accent-hover: #1A3356;
+  --color-accent-soft: #EDF1F6;
+
+  /* Semantic colours reserved for verdicts & warnings */
+  --color-ok: #15803D;
+  --color-ok-soft: #F0FDF4;
+  --color-ok-border: #BBF7D0;
+  --color-warn: #B45309;
+  --color-warn-soft: #FFFBEB;
+  --color-warn-border: #FDE68A;
+  --color-err: #B91C1C;
+  --color-err-soft: #FEF2F2;
+  --color-err-border: #FECACA;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
